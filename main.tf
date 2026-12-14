@@ -51,6 +51,7 @@ resource "azurerm_data_factory" "this" {
       git_url            = github_configuration.value.git_url
       repository_name    = github_configuration.value.repository_name
       root_folder        = github_configuration.value.root_folder
+      last_commit_id     = github_configuration.value.last_commit_id
       publishing_enabled = github_configuration.value.publishing_enabled
     }
   }
