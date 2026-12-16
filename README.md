@@ -142,6 +142,7 @@ object({
       git_url            = string
       repository_name    = string
       root_folder        = string
+      last_commit_id     = optional(string)
       publishing_enabled = optional(bool)
     }))
     credentials = optional(object({
